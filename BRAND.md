@@ -137,7 +137,7 @@ Made by UCG after the guides were delivered. Where they differ from the guides, 
 - **unitedclubgymnastics.org** is the web address (the guides say unitedgymnastics.org).
 - **Palette-only UI**: no extra grays or navies.
 - **Expressive colors** are exactly the six swatches, no in-between shades.
-- **The mark** is the clean, constructed version in `assets/logos/`; any outline stays thinner than the gap between its V's.
+- **The mark** is the clean, constructed version in `assets/logos/`. No strokes or outlines on it unless your team lead or department head approves (2026-11-14; the Expressive guide allows them); an approved outline stays thinner than the gap between its V's.
 - **House style:** no emoji in official communications; "UCG", with "NAIGC" only for history; the date and time formats above; numbered policies use one automatic decimal list ([`references/docs.md`](references/docs.md)).
 - **Accessibility:** alt text on every image, captions on every video with speech, and color never the only signal (pair it with a word or icon).
 - **Photos** in this kit are for UCG materials only, with no photographer credit needed.

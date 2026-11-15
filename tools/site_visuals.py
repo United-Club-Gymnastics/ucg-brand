@@ -904,7 +904,6 @@ def mark_moves(ctx):
               f'<img src="{primary}" alt="" style="max-height:44px;position:relative"></div>')
     dos = [
         do("Recolor within the palette", t(masked(primary, "#ADBAE9"), "#1E2B38")),
-        do("Add a stroke", t(outlined("#DBEBEE", MG.STROKE_GOOD), "#1E2B38")),
         do("Use it huge in the background", big_bg),
     ]
     typed = (f'<div class="tile on-white" style="min-height:150px;gap:12px"><img src="{mark}" alt="" style="max-height:64px">'
@@ -914,11 +913,11 @@ def mark_moves(ctx):
         dont("Don't use off-palette colors", t(masked(primary, "#2FB34A"), "#FFFFFF")),
         dont("Don't retype the wordmark", typed),
         dont("Don't lose contrast", t(masked(primary, "#ADBAE9"), "#DBEBEE")),
-        dont("Don't let strokes touch", t(outlined("#DBEBEE", MG.STROKE_TOO_THICK), "#1E2B38")),
+        dont("Don't add a stroke without approval", t(outlined("#DBEBEE", MG.STROKE_GOOD), "#1E2B38")),
     ]
     return (vis("Do", f'<div class="grid" style="--min:220px">{"".join(dos)}</div>')
             + vis("Don't", f'<div class="grid" style="--min:220px">{"".join(donts)}</div>',
-                  "Recoloring within the palette works in any material (DG p26, p42). Expressive work adds the six expressive colors, strokes and big crops. See the <a href=\"../logos/\">logo rules</a>."))
+                  "Recoloring within the palette works in any material (DG p26, p42). Expressive work adds the six expressive colors and big crops. Strokes and outlines need approval from your team lead or department head. See the <a href=\"../logos/\">logo rules</a>."))
 
 
 def expressive_colors(ctx):

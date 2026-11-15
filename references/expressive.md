@@ -28,7 +28,7 @@ Not every surface is the place to get expressive (EDG p4).
 
 Every expressive piece needs at least one recognizable **anchor** so people know where it came from (EDG p5). There are three. Keep at least one locked and you can play with the rest.
 
-- **Logo.** The strongest anchor. You can change the color it plays, add a stroke, or let it sit big in the background. You can't redraw it. As long as the mark is there and unchanged in shape, people know it's us.
+- **Logo.** The strongest anchor. You can change the color it plays or let it sit big in the background. You can't redraw it. As long as the mark is there and unchanged in shape, people know it's us.
 - **Color.** Where you get the most room. Pull from the brand palette and the expressive colors below to shift the mood of a piece while staying on-brand. Off-palette colors are the fastest way to look like someone else.
 - **Type.** Greed Condensed (or Saira Condensed) carries the voice. Scale it big, stack it, let it drive the layout. Keep the typeface on-system and the personality comes through on its own.
 
@@ -37,7 +37,6 @@ Every expressive piece needs at least one recognizable **anchor** so people know
 Recoloring within the brand palette is allowed in any material (DG p26, p42). Expressive work (merch, campaigns, event graphics) can also:
 
 - **Recolor** the logo or mark in an expressive color, with enough contrast to read: 3:1 against its background and an approved pair.
-- **Add a stroke** or use an outlined version (EDG p5). Keep the stroke thinner than the gap between neighboring V's (under 4% of the mark's width; about 3% looks right), so every outline stays separate and never touches the next one. Leave room around the mark so nothing crops the stroke.
 - **Use it huge in the background,** cropped off the edge of a shirt or graphic, behind the main logo or type.
 - **Add texture** (a distressed or print-worn finish) over the shape, without changing the shape.
 - **Repeat it** in a pattern, like the event pattern below.
@@ -84,7 +83,7 @@ Designs from UCG's 2026 merch concepts. Images in `site/examples/expressive/`.
 
 Look at how big athletic brands stretch their identity across merch, events and campaigns, and notice what stays the same.
 
-1. **The mark never disappears.** On event and apparel work the logo is always in the frame. It might change color, carry a stroke or play a background role, but it's never redrawn. The fun happens around it.
+1. **The mark never disappears.** On event and apparel work the logo is always in the frame. It might change color or play a background role, but it's never redrawn. The fun happens around it.
 2. **The type does the heavy lifting.** Strong, bold type is what makes the work feel like theirs. Colors shift with the context, but the typographic voice holds.
 3. **Color flexes, identity holds.** Expressive pieces reach into a wider color range for energy and mood, while the core elements underneath keep it grounded.
 
@@ -94,6 +93,6 @@ Look at how big athletic brands stretch their identity across merch, events and 
 - **Do pull color from the approved range:** the brand palette plus the six expressive colors, nothing else.
 - **Do let type carry the energy.** Strong type is the fastest route to on-brand personality.
 - **Do keep every piece of text to the color pairs,** so the facts stay easy to read.
-- **Don't redraw the mark.** Recolor it, stroke it, move it, crop it big in the background; never rebuild it.
-- **Don't let outlines touch.** A stroke as wide as the gap between V's (about 4% of the mark's width) merges them.
+- **Don't redraw the mark.** Recolor it, move it, crop it big in the background; never rebuild it.
+- **Don't add a stroke or outline** without approval from your team lead or department head (UCG decision; the Expressive guide allows it, EDG p5). If one is approved, keep it thinner than the gap between neighboring V's (under 4% of the mark's width) so the outlines never touch.
 - **Do hire a designer** for anything big or public-facing, like apparel and large print runs. Questions about whether something is on-brand? Ask your team lead or department head.
