@@ -29,7 +29,7 @@ Lead with the moment or the useful fact, then the next step. Short paragraphs re
 
 ## Print
 
-- Use CMYK / Pantone values from `brand.json` (Navy PMS 2377, Blue Green 551, Light Blue 551 at 50%, Purple 270, Red Orange 7416, Dark Blue Green 7477, Golden Yellow 123). Swatch file: `assets/palette/UCG_Colors.ase`.
+- Use CMYK / Pantone values from `brand.json` (Navy PMS 7547 C, Blue Green 551, Light Blue 628 C, Purple 270, Red Orange 7416, Dark Blue Green 7477, Golden Yellow 123). Swatch file: `assets/palette/UCG_Colors.ase`.
 - Vector logos (SVG, or the AI/EPS/PDF masters in the UCG toolkit) for anything printed large.
 - File types: PDF for layouts, TIFF or high-res JPEG for photos, EPS/SVG for vector art.
 - Small print (URL, phone, address) can be tiny Suisse / Arial, as long as the pair works at small sizes (Navy on light, White or Light Blue on Navy).

@@ -47,9 +47,9 @@
 
   "colors": {
     "primary": [
-      { "id": "navy", "name": "Navy Blue", "hex": "#1E2B38", "rgb": [30, 43, 56], "cmyk": [46, 23, 0, 78], "pantone": "2377", "source": "DG p39" },
+      { "id": "navy", "name": "Navy Blue", "hex": "#1E2B38", "rgb": [30, 43, 56], "cmyk": [46, 23, 0, 78], "pantone": "7547 C", "source": "DG p39" },
       { "id": "blue-green", "name": "Blue Green", "hex": "#A5C8CF", "rgb": [165, 200, 207], "cmyk": [20, 3, 0, 19], "pantone": "551", "source": "DG p39" },
-      { "id": "light-blue", "name": "Light Blue", "hex": "#DBEBEE", "rgb": [219, 235, 238], "cmyk": [8, 1, 0, 7], "pantone": "551 (50% tint)", "source": "DG p39" }
+      { "id": "light-blue", "name": "Light Blue", "hex": "#DBEBEE", "rgb": [219, 235, 238], "cmyk": [8, 1, 0, 7], "pantone": "628 C", "source": "DG p39" }
     ],
     "secondary": [
       { "id": "purple", "name": "Purple", "hex": "#ADBAE9", "rgb": [173, 186, 233], "cmyk": [26, 20, 0, 9], "pantone": "270", "source": "DG p40" },
@@ -138,6 +138,7 @@
       "WCAG AA on top of the guide's approved color pairs, everywhere.",
       "Emails are dark text on light backgrounds: White, Light Blue and Blue Green sections; Navy only for text and buttons.",
       "Web address: unitedclubgymnastics.org.",
+      "Print Pantones: Navy Blue is PMS 7547 C and Light Blue is PMS 628 C (the Design Guide lists 2377 and 551 at a 50% tint).",
       "UI uses palette colors only: no extra grays or navies.",
       "Expressive colors are exactly the six swatches.",
       "The mark is the clean, constructed version in assets/logos/. No strokes or outlines on it unless a team lead or department head approves; an approved outline stays thinner than the gap between its V's.",
