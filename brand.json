@@ -138,7 +138,7 @@
       "WCAG AA on top of the guide's approved color pairs, everywhere.",
       "Emails are dark text on light backgrounds: White, Light Blue and Blue Green sections; Navy only for text and buttons.",
       "Web address: unitedclubgymnastics.org.",
-      "Print Pantones: Navy Blue is PMS 7547 C and Light Blue is PMS 628 C (the Design Guide lists 2377 and 551 at a 50% tint).",
+      "Print Pantones: Navy Blue is PMS 7547 C and Light Blue is PMS 628 C (the Design Guide lists 2377 and 551 at a 50% tint). Changed while working with A-1 Awards on the Nationals 2027 medals: the guide's Pantones weren't close enough to the RGB values, so these are closer matches.",
       "UI uses palette colors only: no extra grays or navies.",
       "Expressive colors are exactly the six swatches.",
       "The mark is the clean, constructed version in assets/logos/. No strokes or outlines on it unless a team lead or department head approves; an approved outline stays thinner than the gap between its V's.",

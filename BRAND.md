@@ -135,7 +135,7 @@ Made by UCG after the guides were delivered. Where they differ from the guides, 
 - **WCAG AA** on top of the guide's approved pairs, everywhere.
 - **Emails are dark text on light backgrounds** (2026-11-10): White, Light Blue and Blue Green sections; Navy only for text and buttons ([`references/email.md`](references/email.md)).
 - **unitedclubgymnastics.org** is the web address (the guides say unitedgymnastics.org).
-- **Print Pantones** (2026-12-16): Navy Blue is PMS 7547 C and Light Blue is PMS 628 C (the Design Guide lists 2377 and 551 at a 50% tint). Values in `brand.json`.
+- **Print Pantones** (2026-12-16): Navy Blue is PMS 7547 C and Light Blue is PMS 628 C (the Design Guide lists 2377 and 551 at a 50% tint). Changed while working with A-1 Awards on the Nationals 2027 medals: the guide's Pantones weren't close enough to the RGB values, so these are closer matches. Values in `brand.json`.
 - **Palette-only UI**: no extra grays or navies.
 - **Expressive colors** are exactly the six swatches, no in-between shades.
 - **The mark** is the clean, constructed version in `assets/logos/`. No strokes or outlines on it unless your team lead or department head approves (2026-11-14; the Expressive guide allows them); an approved outline stays thinner than the gap between its V's.
